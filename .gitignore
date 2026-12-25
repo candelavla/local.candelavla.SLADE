@@ -1,4 +1,4 @@
 repo/
-build-dir/
+build/
 .flatpak-builder/
 testing-repo/

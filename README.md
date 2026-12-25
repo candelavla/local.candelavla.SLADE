@@ -1,8 +1,16 @@
 # SLADE
 
-Welcome to the Flathub specific package for [SLADE](https://slade.mancubus.net/).
+This is an unofficial package for [SLADE](https://slade.mancubus.net/) which is more updated than the EOL official flatpak.
+
+Current version: SLADE 3.3.2 @ GNOME 51 runtime
+
+GZDoom is no longer bundled with the application.
+
+To install, you'll need to build the flatpak locally. Make sure you have `org.flatpak.Builder` and then follow the steps below:
+1) `git clone https://github.com/candelavla/local.candelavla.SLADE`
+2) `cd local.candelavla.SLADE`
+3) `flatpak run org.flatpak.Builder --install --user ~/local.candelavla.SLADE/build local.candelavla.SLADE.yaml`
 
 ## Security consideration
 
-This application has access to your Home directory and comes bundled with GZDoom. The normal package of [GZDoom](https://flathub.org/en/apps/org.zdoom.GZDoom) is sandboxed and recommended for daily use.
-
+SLADE will have has access to your entire home directory by default, as it would if installed outside of Flatpak.
